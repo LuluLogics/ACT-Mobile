@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "812027974595",
+    "project_id": "currency_exchange-database-508c1",
+    "storage_bucket": "currency-exchange-database-508c1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812027974595:android:fb826cd3ce29ab20dc2376",
+        "android_client_info": {
+          "package_name": "com.example.currency_exchange"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812027974595-fe541fqeghi27uo1l763co9c3c3t9a43.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.currency_exchange",
+            "certificate_hash": "59cfc7700d19bcf5b2452495ffff63b758db18fe"
+          }
+        },
+        {
+          "client_id": "812027974595-m65p7q7841ueubro0igl4k460jm13s8p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACIpjiyN3BZNnrlr3pe0Z45k6M9hKJi_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812027974595-m65p7q7841ueubro0igl4k460jm13s8p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812027974595:android:9ed221d0c3d5f190dc2376",
+        "android_client_info": {
+          "package_name": "com.example.currency_exchange"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812027974595-m65p7q7841ueubro0igl4k460jm13s8p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACIpjiyN3BZNnrlr3pe0Z45k6M9hKJi_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812027974595-m65p7q7841ueubro0igl4k460jm13s8p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
